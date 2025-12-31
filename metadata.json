@@ -1,0 +1,5 @@
+{
+  "name": "Patent Examination Dashboard",
+  "description": "A high-performance dashboard for analyzing patent examination data, focusing on standard unit accumulation across departments, examiners, and timelines.",
+  "requestFramePermissions": []
+}
